@@ -12,7 +12,6 @@ import { NesSettingsEditor } from './settings';
 import {
   AchievementsScreen,
   CustomPauseScreen,
-  EditorScreen,
   EmojiEventsWhiteImage,
   GamepadWhiteImage,
   KeyboardWhiteImage,
@@ -21,6 +20,7 @@ import {
   SaveStatesEditor,
   SaveWhiteImage,
   SettingsAppWhiteImage,
+  ViewControlsEditor,
   WsBackground,
   WscBackground,
   TEXT_IDS,
@@ -156,7 +156,7 @@ export class EmulatorPauseScreen extends Component {
           />
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
-          <EditorScreen
+          <ViewControlsEditor
             onClose={closeCallback}
             tabs={[
               {
